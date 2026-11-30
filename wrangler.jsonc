@@ -1,0 +1,23 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "byrd-blog",
+	"compatibility_date": "2026-11-30",
+
+	"workers_dev": true,
+
+	"routes": [
+		{
+			"pattern": "byrd.ws/blog",
+			"zone_name": "byrd.ws",
+		},
+		{
+			"pattern": "byrd.ws/blog/*",
+			"zone_name": "byrd.ws",
+		},
+	],
+
+	"assets": {
+		"directory": "./dist",
+		"base_path": "/blog",
+	},
+}
