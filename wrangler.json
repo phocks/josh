@@ -9,11 +9,11 @@
 
 	"routes": [
 		{
-			"pattern": "byrd.ws/blog",
+			"pattern": "byrd.ws/test",
 			"zone_name": "byrd.ws"
 		},
 		{
-			"pattern": "byrd.ws/blog/*",
+			"pattern": "byrd.ws/test/*",
 			"zone_name": "byrd.ws"
 		}
 	]

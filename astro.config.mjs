@@ -5,7 +5,7 @@ import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
     site: "https://byrd.ws",
-    base: "/blog",
+    base: "/test",
     trailingSlash: "always",
     integrations: [mdx(), sitemap()],
 });
