@@ -7,17 +7,16 @@
 
 	"routes": [
 		{
-			"pattern": "byrd.ws/blog",
+			"pattern": "byrd.ws/~josh",
 			"zone_name": "byrd.ws",
 		},
 		{
-			"pattern": "byrd.ws/blog/*",
+			"pattern": "byrd.ws/~josh/*",
 			"zone_name": "byrd.ws",
 		},
 	],
-
 	"assets": {
 		"directory": "./dist",
-		"base_path": "/blog",
+		"base_path": "~josh",
 	},
 }
