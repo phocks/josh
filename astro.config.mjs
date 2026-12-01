@@ -8,7 +8,7 @@ import { defineConfig, fontProviders } from "astro/config";
 export default defineConfig({
 	site: "https://byrd.ws",
 	base: "/~josh",
-	trailingSlash: "always",
+	trailingSlash: "never",
 	output: "static",
 	integrations: [mdx(), sitemap()],
 	fonts: [
