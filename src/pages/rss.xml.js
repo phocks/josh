@@ -2,7 +2,7 @@ import { getCollection } from "astro:content";
 import rss from "@astrojs/rss";
 import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
 
-async function GET(context) {
+const GET = async (context) => {
 	const posts = await getCollection("blog");
 	return rss({
 		title: SITE_TITLE,
@@ -13,6 +13,6 @@ async function GET(context) {
 			link: `/~josh/${post.id}/`,
 		})),
 	});
-}
+};
 
 export { GET };
