@@ -1,3 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+  h1 {
+    font-weight: bold;
+  }
+}
+
 body {
   font-family: var(--font-dm-mono);
 }
