@@ -1,3 +1,8 @@
 body {
-	font-family: var(--font-atkinson);
+  font-family: var(--font-bytesized);
+  font-size: 18px;
+}
+
+h1 {
+  margin-top: 0;
 }
