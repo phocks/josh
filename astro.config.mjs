@@ -13,20 +13,9 @@ export default defineConfig({
   integrations: [mdx(), sitemap()],
   fonts: [
     {
-      provider: fontProviders.local(),
-      name: "Bytesized",
-      cssVariable: "--font-bytesized",
-      fallbacks: ["monospace"],
-      options: {
-        variants: [
-          {
-            src: ["./src/assets/fonts/bytesized2.woff2"],
-            weight: 400,
-            style: "normal",
-            display: "swap",
-          },
-        ],
-      },
+      provider: fontProviders.google(),
+      name: "DM Mono",
+      cssVariable: "--font-dm-mono",
     },
   ],
 });

@@ -1,6 +1,5 @@
 body {
-  font-family: var(--font-bytesized);
-  font-size: 18px;
+  font-family: var(--font-dm-mono);
 }
 
 h1 {
